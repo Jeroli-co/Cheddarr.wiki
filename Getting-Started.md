@@ -2,3 +2,4 @@ The Cheddarr wiki should help you through installation and setup as well as help
 
 ### Getting Started ###
 - [[Installation]]
+- [[Setup Guide]]
