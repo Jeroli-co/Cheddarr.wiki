@@ -1,8 +1,9 @@
-> Cheddarr is in ALPHA stage, keep in mind that some things are very likely to break.
+:warning: Cheddarr is in ALPHA stage, keep in mind that some things are very likely to break.
 
-> You can use the image jerolico/cheddarr:develop to have pre-releases
+
 
 # Docker
+> You can use the image jerolico/cheddarr:develop to have pre-releases
 
 ## Basic
 ```
