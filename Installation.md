@@ -1,6 +1,6 @@
 :warning: Cheddarr is in ALPHA stage, keep in mind that some things are very likely to break.
 
-> After installing Cheddarr, head over to http://[addresss]:9090
+> After installing Cheddarr, head over to http://[address]:9090
 
 # Docker
 > You can use the image jerolico/cheddarr:develop to have pre-releases
